@@ -10,7 +10,7 @@ GirS - 96 SEDs
 BaSS - 116 SEDs
 
 This is an example header for each SED:
-
+> 
 #
 # SIMPLE  =                    T / Tue Jun 02 08:48:18 2015      
 # BITPIX  =                  -32 / Number of bits per data pixel                  
@@ -133,6 +133,7 @@ For further information, please refer to <a title="Paper II" href="http://smg.as
 </tr>
 </tbody>
 </table>
+> 
 &nbsp;
 
 <hr />
