@@ -12,18 +12,17 @@ BaSS - 116 SEDs
 
 This is an example header for each SED:
 
-#
-# SIMPLE  =                    T / Tue Jun 02 08:48:18 2015      
-# BITPIX  =                  -32 / Number of bits per data pixel                  
-# NAXIS   =                    1 / Number of data axes                            
-# NAXIS1  =                 15000 /
-# XUNITS  = 'um      '           / Wavelength Units                               
-# YUNITS  = 'Lsun Msun-1 um-1'           / Flux Units                                     
-# WAVETYPE= 'Vacuum  '           / Wavelength Type                                
-# MINWAVE =             0.93531400 / Minimum wavelength (um)                        
-# MAXWAVE =            2.4107417 / Maximum wavelength (um)                        
-#                                      
-# END                                                                             
+#SIMPLE  =                    T / Tue Jun 02 08:48:18 2015      
+#BITPIX  =                  -32 / Number of bits per data pixel                  
+#NAXIS   =                    1 / Number of data axes                            
+#NAXIS1  =                 15000 /
+#XUNITS  = 'um      '           / Wavelength Units                               
+#YUNITS  = 'Lsun Msun-1 um-1'           / Flux Units                                     
+#WAVETYPE= 'Vacuum  '           / Wavelength Type                                
+#MINWAVE =             0.93531400 / Minimum wavelength (um)                        
+#MAXWAVE =            2.4107417 / Maximum wavelength (um)                        
+                                     
+#END                                                                             
 #=====================================================================
 #Wavelength (microns)  Flux (Lsun Msun-1 um-1)
 #=====================================================================
