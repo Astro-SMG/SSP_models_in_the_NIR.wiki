@@ -27,7 +27,7 @@ This is an example header for each SED:
 #Wavelength (microns)  Flux (Lsun Msun-1 um-1)
 #=====================================================================
 
-For further information, please refer to <a title="Paper II" href="http://smg.astro-research.net/publication-list/">Paper II</a> and if a different format is needed, please <a href="mailto:s.meneses-goytia@astro.rug.nl?subject=SEDs_format">contact me</a>.
+For further information, please refer to <a title="Paper II" href="https://ui.adsabs.harvard.edu/abs/2015A%26A...582A..97M/abstract">Paper II</a> and if a different format is needed, please <a href="mailto:s.menesesgoytia@gmail.com?subject=SEDs_format">contact me</a>.
 &nbsp;
 
 <strong>Integrated colours and line-strength indices from our models</strong>
