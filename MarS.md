@@ -1,6 +1,6 @@
 <strong>Spectral Energy Distributions of our MarS models</strong>
 
-The spectral energy distributions (SEDs) can be downloaded in a zip-file from this <a title="MarS" href="http://smg.astro-research.net/research/MarS.zip">link</a> in ascii format.
+The spectral energy distributions (SEDs) can be downloaded in a zip-file from this <a title="MarS" href="https://github.com/Astro-SMG/SSP_models_in_the_NIR/blob/master/MarS.zip">link</a> in ascii format.
 The nomenclature of each SED is as follows: 
 isochrone_IMF_sed_XXXX_H_Z_X.XXXXXXXXX_Tg_XX.XXXXXXXe+XX.fits - where XXXX tells whether those models contain C-stars or no (COMBO or NOCS respectively), H is the spectral band in which normalization occurred, Z_X.XXXXXXXXX is the metallicity in terms of Z and Tg_XX.XXXXXXXe+XX is the age in years.
 &nbsp;
