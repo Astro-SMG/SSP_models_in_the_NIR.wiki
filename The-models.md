@@ -26,7 +26,7 @@ This is an example header for each SED:
 #Wavelength (microns)  Flux (Lsun Msun-1 um-1)
 #=====================================================================
 
-For further information, please refer to <a title="Paper II" href="http://smg.astro-research.net/publication-list/">Paper II</a>.
+For further information, please refer to <a title="Paper II" href="https://ui.adsabs.harvard.edu/abs/2015A%26A...582A..97M/abstract">Paper II</a>.
 
 <table border="1" cellpadding="3" align="CENTER"><caption><strong>Single Stellar Population model properties and parameter coverage</strong></caption>
 <tbody>
@@ -37,8 +37,8 @@ For further information, please refer to <a title="Paper II" href="http://smg.as
 </tr>
 <tr>
 <td align="LEFT">Stellar library</td>
-<td align="CENTER"><em><a title="IRTF spectral library" href="http://smg.astro-research.net/ssp-models/irtf-spectral-library/">IRTF spectral library</a></em></td>
-<td align="CENTER"><a title="Stellar parameters" href="http://smg.astro-research.net/ssp-models/the-models/stellar-library/">Stellar parameters</a></td>
+<td align="CENTER"><em><a title="IRTF spectral library" href="https://github.com/Astro-SMG/IRTF_spectral_stellar_library/wiki/IRTF-spectral-stellar-library">IRTF spectral library</a></em></td>
+<td align="CENTER"><a title="Stellar parameters" href="https://github.com/Astro-SMG/SSP_models_in_the_NIR/wiki/Stellar-library-for-SSP-modeling">Stellar parameters</a></td>
 </tr>
 <tr>
 <td align="LEFT">Wavelength range</td>
@@ -48,7 +48,7 @@ For further information, please refer to <a title="Paper II" href="http://smg.as
 <tr>
 <td align="LEFT">Resolution</td>
 <td align="CENTER">5.9 Å at 1.22 µm</td>
-<td align="CENTER">See <a title="Publications" href="http://smg.astro-research.net/publication-list/">Paper I</a></td>
+<td align="CENTER">See <a title="Publications" href="https://ui.adsabs.harvard.edu/abs/2015A%26A...582A..96M/abstract">Paper I</a></td>
 </tr>
 <tr>
 <td align="LEFT"></td>
@@ -93,7 +93,7 @@ For further information, please refer to <a title="Paper II" href="http://smg.as
 <tr>
 <td align="LEFT">Metallicity range</td>
 <td align="CENTER">0.70 ≤ [Z/Z<sub>☉</sub>] ≤ 0.20 dex</td>
-<td align="CENTER">See <a title="Publications" href="http://smg.astro-research.net/publication-list/">Paper II</a> for discussion</td>
+<td align="CENTER">See <a title="Publications" href="https://ui.adsabs.harvard.edu/abs/2015A%26A...582A..97M/abstract">Paper II</a> for discussion</td>
 </tr>
 <tr>
 <td align="LEFT"></td>
@@ -118,17 +118,17 @@ For further information, please refer to <a title="Paper II" href="http://smg.as
 <tr>
 <td align="LEFT">Isochrones</td>
 <td align="CENTER">Marigo et al. 2008</td>
-<td align="CENTER"><a href="http://smg.astro-research.net/ssp-models/the-models/MarS/">Mar</a></td>
+<td align="CENTER"><a href="https://github.com/Astro-SMG/SSP_models_in_the_NIR/wiki/MarS/">Mar</a></td>
 </tr>
 <tr>
 <td align="LEFT"></td>
 <td align="CENTER">Girardi et al. 2000</td>
-<td align="CENTER"><a href="http://smg.astro-research.net/ssp-models/the-models/GirS/">Gir</a></td>
+<td align="CENTER"><a href="https://github.com/Astro-SMG/SSP_models_in_the_NIR/wiki/GirS/">Gir</a></td>
 </tr>
 <tr>
 <td align="LEFT"></td>
 <td align="CENTER">Pietrinferni et al. 2004</td>
-<td align="CENTER"><a href="http://smg.astro-research.net/ssp-models/the-models/BaSS/">BaS</a></td>
+<td align="CENTER"><a href="https://github.com/Astro-SMG/SSP_models_in_the_NIR/wiki/BaSS/">BaS</a></td>
 </tr>
 </tbody>
 </table>
